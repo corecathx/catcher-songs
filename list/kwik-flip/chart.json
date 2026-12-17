@@ -1,0 +1,30 @@
+{
+	"name": "kwik-flip",
+	"displayName": "Kwik Flip",
+	"metadata": {
+		"artist": "angie",
+		"charter": "CoreCat"
+	},
+	"bpm": 153,
+	"notes": [
+		{
+			"lane": 1,
+			"holds": null,
+			"time": 392.156862745098
+		},
+		{
+			"time": 784.313725490196,
+			"lane": 2
+		},
+		{
+			"lane": 2,
+			"holds": null,
+			"time": 1078.43137254902
+		},
+		{
+			"lane": 2,
+			"holds": null,
+			"time": 1274.50980392157
+		}
+	]
+}

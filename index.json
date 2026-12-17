@@ -1,0 +1,16 @@
+{
+	"provider": {
+		"id": "catcher",
+		"name": "catcher song database",
+		"description": "Official catcher song database.",
+		"version": "0.1.0"
+	},
+	"database": {
+		"apiLevel": 1
+	},
+	"songs": [
+        "kwik-flip",
+        "life-kinda-sucks",
+        "streetcat"
+	]
+}
