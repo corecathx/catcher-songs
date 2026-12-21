@@ -1,12 +1,12 @@
 {
 	"name": "life-kinda-sucks",
-	"displayName": "Life kinda sucks ft. Kasane Teto",
+	"displayName": "Life kinda sucks",
 	"metadata": {
 		"artist": "ROMA",
 		"charter": "CoreCat"
 	},
 	"bpm": 187,
-	"scrollSpeed": 1,
+	"scrollSpeed": 3,
 	"notes": [
 		{
 			"time": 320.855614973262,

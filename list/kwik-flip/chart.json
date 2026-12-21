@@ -5,16 +5,23 @@
 		"artist": "angie",
 		"charter": "CoreCat"
 	},
+	"offset": 0,
 	"bpm": 153,
+	"scrollSpeed": 3,
 	"notes": [
+		{
+			"time": 0,
+			"lane": 1
+		},
 		{
 			"lane": 1,
 			"holds": null,
 			"time": 392.156862745098
 		},
 		{
-			"time": 784.313725490196,
-			"lane": 2
+			"lane": 2,
+			"holds": null,
+			"time": 784.313725490196
 		},
 		{
 			"lane": 2,
@@ -102,7 +109,6 @@
 			"time": 5882.35294117647
 		},
 		{
-			"time": 6274.50980392157,
 			"lane": 1,
 			"holds": [
 				{
@@ -125,7 +131,8 @@
 					"lane": 3,
 					"time": 1568.62745098039
 				}
-			]
+			],
+			"time": 6274.50980392157
 		},
 		{
 			"lane": 4,

@@ -2,6 +2,7 @@
 	"name": "displayholic",
 	"displayName": "AnythingBecomeMoe - Displayholic",
 	"bpm": 110,
+	"scrollSpeed": 3,
 	"notes": [
 		{
 			"holds": null,
